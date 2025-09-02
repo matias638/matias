@@ -1,0 +1,230 @@
+<style>@import url('https://fonts.googleapis.com/css2?family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap');
+</style>
+
+/* generales */
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: ub;
+}
+
+.section {
+    min-height: 100vh;
+    align-items: end;
+    display: grid;
+}
+
+
+h1 {
+    text-transform: uppercase;
+    font-size: 30px;
+    text-align: center;
+}
+
+h2 {
+    font-size: 35px;
+    color: red;
+    font-weight: 1000;
+    text-align: center;
+}
+
+h3 {
+    font-size: 20px;
+    color: black;
+    font-weight: 1000;
+    text-align: center;
+}
+h4{
+    font-size: 25px;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+p {
+    font-size: medium;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+    {
+    background-color: rgb(20, 55, 86);
+}
+
+body {
+    font-family: "Ubuntu", sans-serif;
+
+}
+
+img {
+    width: 500px;
+    border-radius: 40px;
+    align-items: center;
+}
+
+.card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.carousel {
+    scroll-behavior: smooth;
+}
+
+
+.active {
+    color: red;
+}
+
+.contenedor {
+    max-width: 1320px;
+    margin: 0 auto;
+}
+
+.contact-form {
+    padding: 30px;
+    background-color: #f8f9fa;
+    border-radius: 10px;
+}
+
+.img-column img {
+    width: 100%;
+    height: auto;
+    margin-bottom: 15px;
+    border-radius: 10px;
+}
+
+.inicio{
+    display: flex;
+}
+
+/* header */
+header nav ul li a {
+    text-decoration: none;
+    color: rgb(136, 8, 8);
+}
+
+
+
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    padding: 0 auto;
+    margin: 0 auto
+}
+
+.header .hamburguesa {
+    display: none;
+    align-items: center;
+}
+
+.header .hamburguesa i {
+    font-size: 40px;
+}
+
+
+.header nav ul {
+    display: flex;
+    list-style-type: none;
+    column-gap: 100px;
+    ;
+}
+
+.header nav {
+    display: flex;
+    align-items: center;
+}
+
+
+
+
+
+.logo {
+    height: 100px;
+    width: 100px;
+    border-radius: 10px;
+
+}
+
+/grid /
+.grid-imagenes {
+    display:grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    max-width: 800px;
+    margin: 10px auto;
+}
+
+.grid-imagenes img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    object-fit: cover;
+    border: 4px solid #1d110a;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    }
+
+/* main */
+.sommier {
+    min-height: 100vh;
+}
+
+.colchones {
+    min-height: 100vh;
+}
+
+.inicio {
+    display: flex;
+    column-gap: 50px;
+}
+
+.iconos {
+    font-size: 100px;
+    display: flex;
+    column-gap: 50px;
+
+}
+
+.icones {
+    column-gap: 50px;
+}
+
+.productos {
+    display: flex;
+    column-gap: 320px;
+    font-size: 80%;
+}
+
+.boton {
+    background-color: rgb(0, 255, 170);
+    font-size: large;
+    padding: 15px 25px;
+    text-decoration: none;
+    border: 3px solid black;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    text-align: center;
+
+}
+
+.productos div {
+    margin-top: 70px;
+}
+
+@media (max-width:991px) {
+    .header .hamburguesa {
+        display: block;
+    }
+
+    .header nav {
+        display: none;
+    }
+
+}
+
+/* footer */
+.footer {
+    background-color: gray;
+    max-width: 1320px;
+    margin: 0 auto;
+}
